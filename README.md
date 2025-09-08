@@ -3,7 +3,7 @@
 A modern, accessible task management application built with React 18, demonstrating industry-standard frontend development practices.
 
 ## 🚀 Live Demo
-[View Live Application](your-deployed-url)
+[View Live Application](https://react-taskdashboard.netlify.app/)
 
 ## 🛠️ Tech Stack
 - **React 18** - Modern hooks and component architecture
